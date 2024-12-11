@@ -1,4 +1,4 @@
-# Building a CICD Pipeline with Jenkins in Docker Starter Code
+# Building a CICD Pipeline with Jenkins in Docker Starter
 
 ## About
 
