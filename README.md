@@ -8,7 +8,7 @@ By following the steps below, you’ll set up and run a Jenkins instance inside 
 
 ## Starting the containers
 
-### 1. Basic Start (Pre-built Images):
+### 1. Basic start (pre-built images):
 
 - To start Jenkins using the pre-built images, run:
   ```bash
@@ -16,7 +16,7 @@ By following the steps below, you’ll set up and run a Jenkins instance inside 
   ```
 - This command will pull and start a Jenkins container along with the necessary environment, running in the background (`-d` means “detached mode”).
 
-### 2. Building Your Own Images:
+### 2. Building your own images:
 
 - If you prefer to build the Docker images yourself, use the `-f build-docker-compose.yaml` flag. For example:
   ```bash
@@ -28,7 +28,7 @@ By following the steps below, you’ll set up and run a Jenkins instance inside 
 
 ## Verifying the Jenkins installation
 
-### 1. Check Container Status:
+### 1. Check container status:
 
 - After running the `docker-compose` command, verify that your Jenkins container is running:
   ```bash
@@ -40,7 +40,7 @@ By following the steps below, you’ll set up and run a Jenkins instance inside 
   ```
 - This will show a list of running containers. Your Jenkins container should be listed with a status like “Up” or “Running.”
 
-### 2. Access Jenkins in Your Browser:
+### 2. Access Jenkins in your browser:
 
 - Open a web browser and go to:
   ```
@@ -50,7 +50,7 @@ By following the steps below, you’ll set up and run a Jenkins instance inside 
 
 ## Cleaning up
 
-### 1. Stop and Remove Containers:
+### 1. Stop and remove containers:
 
 - When you’re finished and want to stop the containers, run:
   ```bash
@@ -58,7 +58,7 @@ By following the steps below, you’ll set up and run a Jenkins instance inside 
   ```
 - This stops and removes the containers but leaves any created data volumes intact.
 
-### 2. Handling Orphan Containers:
+### 2. Handling orphan containers:
 
 - If Docker warns that a resource is still in use, try:
   ```bash
@@ -66,7 +66,7 @@ By following the steps below, you’ll set up and run a Jenkins instance inside 
   ```
 - This ensures any leftover containers not defined in the current Docker Compose file are also removed.
 
-### 3. Removing Data Volumes:
+### 3. Removing data volumes:
 
 - If you want a completely fresh start, removing all data volumes can help:
   ```bash
