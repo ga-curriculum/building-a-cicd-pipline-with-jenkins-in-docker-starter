@@ -2,7 +2,7 @@
 
 ## About
 
-This repository provides starter code for the [**Building a CI/CD Pipeline with Jenkins in Docker**](https://pages.git.generalassemb.ly/modular-curriculum-all-courses/building-a-cicd-pipline-with-jenkins-in-docker/canvas-landing-pages/fallback.html) lesson module.
+This repository provides starter code for the [**Building a CI/CD Pipeline with Jenkins in Docker**](https://ga-curriculum.github.io/building-a-cicd-pipline-with-jenkins-in-docker/canvas-landing-pages/fallback.html) lesson module.
 
 By following the steps below, you’ll set up and run a Jenkins instance inside a Docker container. You’ll then have a working environment to practice creating a CI/CD pipeline.
 
